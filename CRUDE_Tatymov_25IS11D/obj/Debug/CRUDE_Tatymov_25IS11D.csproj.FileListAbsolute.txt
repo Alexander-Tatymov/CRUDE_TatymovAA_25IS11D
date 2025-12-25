@@ -1,0 +1,7 @@
+C:\Users\Alexander\Desktop\Lar\CRUDE_Tatymov_25IS11D\CRUDE_Tatymov_25IS11D\bin\Debug\CRUDE_Tatymov_25IS11D.exe.config
+C:\Users\Alexander\Desktop\Lar\CRUDE_Tatymov_25IS11D\CRUDE_Tatymov_25IS11D\bin\Debug\CRUDE_Tatymov_25IS11D.exe
+C:\Users\Alexander\Desktop\Lar\CRUDE_Tatymov_25IS11D\CRUDE_Tatymov_25IS11D\bin\Debug\CRUDE_Tatymov_25IS11D.pdb
+C:\Users\Alexander\Desktop\Lar\CRUDE_Tatymov_25IS11D\CRUDE_Tatymov_25IS11D\obj\Debug\CRUDE_Tatymov_25IS11D.csproj.AssemblyReference.cache
+C:\Users\Alexander\Desktop\Lar\CRUDE_Tatymov_25IS11D\CRUDE_Tatymov_25IS11D\obj\Debug\CRUDE_Tatymov_25IS11D.csproj.CoreCompileInputs.cache
+C:\Users\Alexander\Desktop\Lar\CRUDE_Tatymov_25IS11D\CRUDE_Tatymov_25IS11D\obj\Debug\CRUDE_Tatymov_25IS11D.exe
+C:\Users\Alexander\Desktop\Lar\CRUDE_Tatymov_25IS11D\CRUDE_Tatymov_25IS11D\obj\Debug\CRUDE_Tatymov_25IS11D.pdb
